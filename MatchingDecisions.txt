@@ -1,0 +1,207 @@
+- AAS_CarbonFootprint_classes --> Done
+- AAS_DigitalNameplate_classes --> Done
+- AAS_FunctionalSafety --> Done
+- AAS_HandoverDocumentation --> Done --> important: models documents not the Content of documents --> cannot be matched to Requirements because the documents can include everything
+- AAS_ProvisionsOfSimulationModels --> same as handover because a Simulation can inclue everything --> A simultion model application Always depends on the context and canot be General located with one aas submodel 
+- DEXPI_plant_classes --> Done on High Level
+- DEXPI_process_classes --> Done High Level
+- metadata4ing_classes --> Done Problem of to high Level description to be mappet to requirements
+- MTP_classes --> done (broad)
+- OntoCape_classes -->
+- WiLD_Ontology_classes --> thwrown out thus high level
+
+2026_01_28 - Evaluation (2)
+
+Product_AAS_CarbonFootprint
+- Carbon Footprint contains Specification and datasheets of the product, Contaions additional information about Component
+- CarbonFootprint does not Contains component/chemical properties,Stores Physical properties of component mixtures and product specifications
+
+Process_AAS_CarbonFootprint
+- CF_Product_PCF_CalculationMethods Contains information about chemical and physical engineering relationships
+- CF_Product_PCF_CalculationMethods Contains Information for process simulation Environments, Contains Equations used for process modelling
+
+Recource_AAS_CarbonFootprint
+- CF_SpecificCarbonFootprint Models Equipment related characteristics, Models Characteristics of mobile Equipment
+- CarbonFootprint does not Models Equipment related attributes
+- CF_Product does not Models Equipment related characteristics
+
+Transformation_AAS_CarbonFootprint
+- CarbonFootprint Contains Laboratory measurements, Contains Equipment independent information about the production process, Contains Residence times, throughputs, or risk potentials
+- CarbonFootprint does not Equipment independent simulation models for the production process, Conceptual design Knowledge, Capability requirements to be fulfilled by the capability model
+
+Capability_AAS_CarbonFootprint
+- CarbonFootprint does not Stationary and dynamic parameters of a largely product independent process plant, Capabilities resulting from the boundary conditions of the used Equipment, Material property parameters of the Equipment, Operational and behavioral equipment information including Automation, Technical criteria (e.g max-min Temperature/pressure/viscosity)
+
+Operation_AAS_CarbonFootprint
+- CarbonFootprint does Monitoring and executing Operation
+- CarbonFootprint does not Modeling of recipes, Plant/PEA configuration, Optimized process parameters
+
+
+Product_AAS_DigitalNameplate
+- Nameplate does not Contains component/chemical properties, Contains Specification and data Sheets, Stores Physical properties of component mixtures and product specifications,Contaions additional information about Component
+ 
+Process_AAS_DigitalNameplate
+- Nameplate does not Contains information about chemical and physical engineering relationships, Contains Information for process simulation Environments, Contains Equations used for process modelling
+
+Recource_AAS_DigitalNameplate
+- Nameplate does Models Equipment related Attributes, Models Characteristics of mobile Equipment, Models Equipment related characteristics, List of equipment elements
+
+Transformation_AAS_DigitalNameplate
+- Nameplate does not Contains Laboratory measurements, Contains Equipment independent information about the production process, Equipment independent simulation models for the production process, Contains Residence times, throughputs, or risk potentials, Conceptual design Knowledge,Capability requirements to be fulfilled by the capability model,
+
+Capability_AAS_DigitalNameplate
+- Nameplate does Material property parameters of the Equipment, Technical criteria (e.g max-min Temperature/pressure/viscosity)
+- Nameplate does not Stationary and dynamic parameters of a largely product independent process plant, Capabilities resulting from the boundary conditions of the used Equipment, Operational and behavioral equipment information including automation
+
+Operation_AAS_DigitalNameplate
+- Nameplate does not Modeling of recipes, Monitoring and executing Operation, Plant/PEA configuration, Optimized process parameters
+
+
+Product_AAS_FunctionalSafety
+- FunctionalSafety does not Contains component/chemical properties, Contains Specification and data Sheets, Stores Physical properties of component mixtures and product specifications, Contaions additional information about Component
+
+Process_AAS_FunctionalSafety
+- FunctionalSafety does not Contains information about chemical and physical engineering relationships, Contains Information for process Simulation Environments, Contains Equations used for process modelling
+
+Recource_AAS_FunctionalSafety
+- FunctionalSafety does not Models Equipment related Attributes, Models Characteristics of mobile Equipment, Models Equipment related characteristics, List of equipment elements
+
+Capability_AAS_FunctionalSafety
+- FunctionalSafety does not Contains Laboratory measurements, Contains Equipment independent information about the production process, Equipment independent simulation models for the production process, Contains Residence times, throughputs, or risk potentials, Conceptual design Knowledge, Capability requirements to be fulfilled by the capability model
+
+Transformation_AAS_FunctionalSafety
+- FunctionalSafety does Operational and behavioral equipment information including Automation, Technical criteria (e.g max-min Temperature/pressure/viscosity)
+- FunctionalSafety does not Material property parameters of the Equipment
+- OperatingConditionsOfFunctionalSafetyCharacteristics does Stationary and dynamic parameters of a largely product independent process plant, Capabilities resulting from the boundary conditions of the used Equipment, Operational and behavioral equipment information including Automation, Technical criteria (e.g max-min Temperature/pressure/viscosity)
+
+Operation_AAS_FunctionalSafety
+- FunctionalSafety does Monitoring and executing operation
+- FunctionalSafety does not Modeling of recipes, Plant/PEA configuration, Optimized process parameters
+
+
+Product_DEXPI_Plant
+- PlantModel does not Contains component/chemical properties, Contains Specification and data Sheets, Stores Physical properties of component mixtures and product specifications, Contaions additional information about Component
+
+Process_DEXPI_Plant
+- PlantModel does not Contains information about chemical and physical engineering relationships, Contains Information for process simulation Environments, Contains Equations used for process modelling
+
+Recource_DEXPI_Plant
+- PlantModel does not Models Equipment related Attributes, Models Characteristics of mobile Equipment, Models Equipment related characteristics, List of equipment elements
+
+Transformation_DEXPI_Plant
+- PlantModel does Contains Equipment independent information about the production process, Contains Residence times, throughputs, or risk potentials, Conceptual design Knowledge, Capability requirements to be fulfilled by the capability model
+- PlantModel does not Contains Laboratory measurements, Equipment independent simulation models for the production process
+
+Capability_DEXPI_Plant
+- PlantModel does Stationary and dynamic parameters of a largely product independent process plant, Operational and behavioral equipment information including Automation, Technical criteria (e.g max-min Temperature/pressure/viscosity)
+- PlantModel does not Capabilities resulting from the boundary conditions of the used equipmentm, Material property parameters of the equipment
+
+Operation_DEXPI_Plant
+- PlantModel does Plant/PEA configuration
+- PlantModel does not Modeling of recipes, Monitoring and executing Operation, Optimized process parameters
+
+
+Product_DEXPI_Process
+- ProcessProcessModel_ListOfMaterialComponents does Contains component/chemical properties,  Contains Specification and data Sheets, Contaions additional information about Component
+- ProcessProcessModel_ListOfMaterialComponents does not Stores Physical properties of component mixtures and product specifications
+- ProcessProcessModel_ProcessConnection irelevant because block Connections are modeled
+- ProcessProcessModel_MaterialComponent analogue 
+- ProcessProcessModel_ProcessStep does not contain Contains component/chemical properties, Contains Specification and data Sheets, Stores Physical properties of component mixtures and product specifications, Contaions additional information about Component
+- ProcessProcessModel_MaterialTemplate does not Contains component/chemical properties, Contains Specification and data Sheets, Stores Physical properties of component mixtures and product specifications, Contaions additional information about Component
+- ProcessProcessModel_MaterialStateType does Contains component/chemical properties, Stores Physical properties of component mixtures and product specifications, Contaions additional information about Component
+- ProcessProcessModel_MaterialStateType does not Contains Specification and data Sheets
+- ProcessProcessModel_materialState refers to Material State Type
+- ProcessProcessModel_Composition refers to MaterialStateType
+- ProcessProcessModel_InstrumentationSystemActivity does not Contains component/chemical properties, Contains Specification and data Sheets, Stores Physical properties of component mixtures and product specifications, Contaions additional information about Component
+
+Process_DEXPI_Process
+- ProcessProcessModel Contains information about chemical and physical engineering relationships, Contains Information for process simulation Environments
+- ProcessProcessModel does not Contains Equations used for process modelling
+
+
+Recource_DEXPI_Process
+- ProcessProcessModel does List of equipment elements
+- ProcessProcessModel does not Models Equipment related Attributes, Models Characteristics of mobile Equipment, Models Equipment related characteristics
+
+Transformation_DEXPI_Process
+- ProcessProcessModel does Contains Equipment independent information about the production process, Contains Residence times, throughputs, or risk potentials, Conceptual design Knowledge, Capability requirements to be fulfilled by the capability model
+- ProcessProcessModel does not Contains Laboratory measurements, Equipment independent simulation models for the production process
+
+Capability_DEXPI_Process
+- ProcessProcessModel does not  Stationary and dynamic parameters of a largely product independent process plant, Capabilities resulting from the boundary conditions of the used Equipment, Material property parameters of the Equipment, Operational and behavioral equipment information including Automation, Technical criteria (e.g max-min Temperature/pressure/viscosity)
+
+Operation_DEXPI_Process
+- ProcessProcessModel does Optimized process parameters
+- ProcessProcessModel does not Modeling of recipes, Monitoring and executing operation, Plant/PEA configuration
+
+
+Product_metadata4ing_classes
+- no match found
+
+Process_metadata4ing_classes
+- hasMeasurementUncertainty Contains information about chemical and physical engineering relationships
+- hasMeasurementUncertainty does not Contains Information for process simulation Environments, Contains Equations used for process modelling
+
+Recource_metadata4ing_classes
+- no match found
+
+Transformation_metadata4ing_classes
+- hasMeasurementUncertainty does Contains Laboratory measurements
+- hasMeasurementUncertainty does not Contains Equipment independent information about the production process, Equipment independent simulation models for the production process, Contains Residence times, throughputs, or risk potentials, Conceptual design Knowledge, Capability requirements to be fulfilled by the capability model
+- Value Contains Laboratory measurements
+- Value does not Contains Equipment independent information about the production process, Equipment independent simulation models for the production process, Contains Residence times, throughputs, or risk potentials, Conceptual design Knowledge, Capability requirements to be fulfilled by the capability model
+
+Capability_metadata4ing_classes
+- no match found
+
+Operation_metadata4ing_classes
+- no match found
+
+Product_MTP
+- None
+
+Process_MTP
+- none
+
+Recource_MTP
+- None
+
+Transformation_MTP
+-ServiceSet does Contains Equipment independent information about the production process
+-ServiceSet does not Contains Laboratory measurements, Equipment independent simulation models for the production process, Contains Residence times, throughputs, or risk potentials, Conceptual design Knowledge, Capability requirements to be fulfilled by the capability model
+
+Capability_MTP
+- ServiceSet contains Operational and behavioral equipment information including Automation
+- ServiceParameter and Configuration Parameter contain Stationary and dynamic parameters of a largely product independent process plant, Capabilities resulting from the boundary conditions of the used Equipment, Operational and behavioral equipment information including Automation, Technical criteria (e.g max-min Temperature/pressure/viscosity)
+- ServiceParameter and Configuration Parameter do not contain Material property parameters of the equipment
+
+Operation_MTP
+- ServiceSet contains Modeling of recipes, Monitoring and executing operation, Optimized process parameters
+- ServiceSet does not Plant/PEA configuration
+
+
+Product_OntoCape
+- material_substance does Contains component/chemical properties, Stores Physical properties of component mixtures and product specifications,Contaions additional information about Component
+- material_substance does not Contains Specification and data sheets
+
+Process_OntoCape
+- simulation_numerical_solution_strategy Contains Information for process simulation environments, Contains Equations used for process modelling
+- simulation_numerical_solution_strategy does not Contains information about chemical and physical engineering relationships
+- chemical_process_system_plant does Contains information about chemical and physical engineering relationships
+- chemical_process_system_plant does not Contains Information for process simulation environments, Contains Equations used for process modelling
+
+Recource_OntoCape
+- chemical_process_system_process_units does Models Equipment related attributes, Models Characteristics of mobile equipment, Models Equipment related characteristics
+- chemical_process_system_process_units does not List of equipment elements
+
+Transformation_OntoCape
+- simulation_numerical_solution_strategy does Equipment independent simulation models for the production process
+- chemical_process_system_process does Contains Equipment independent information about the production process, Contains Residence times, throughputs, or risk potentials, Conceptual design knowledge, Capability requirements to be fulfilled by the capability model
+- chemical_process_system_process does not Contains Laboratory measurements, Equipment independent simulation models for the production process
+
+Capability_OntoCape
+- chemical_process_system_process_units does Stationary and dynamic parameters of a largely product independent process plant, Capabilities resulting from the boundary conditions of the used equipment, Material property parameters of the equipment, Operational and behavioral equipment information including automation, Technical criteria (e.g max-min Temperature/pressure/viscosity)
+
+Operation_OntoCape
+- chemical_process_system_process_units does Modeling of recipes, Plant/PEA configuration, Optimized process parameters
+- chemical_process_system_process_units does not Monitoring and executing operation

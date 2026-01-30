@@ -1,0 +1,14 @@
+{
+    "MTP":
+    [
+        "CommunicationSet",
+        "HMISet",
+        "InformationFlowConnector",
+        "MassFlowConnector",
+        "ServiceSet",
+        "ServiceRelation",
+        "ServiceProcedure",
+        "ServiceParameter",
+        "ConfigurationParameter"
+    ]
+}

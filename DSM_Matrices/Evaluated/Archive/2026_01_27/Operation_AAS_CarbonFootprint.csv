@@ -1,0 +1,5 @@
+,CarbonFootprint,CF_Product,CF_Product_ProductCarbonFootprint,CF_Product_PCF_LifeCyclePhases,CF_Product_PCF_CalculationMethods,CF_SpecificCarbonFootprint,CF_SpecificCarbonFootprint_Rule,CF_SpecificCarbonFootprint_ExternalAPI,CF_SpecificCarbonFootprint_Information
+Modeling of recipes ,0,0,0,0,0,0,0,0,0
+Monitoring and executing operation ,1,1,1,1,1,1,1,1,1
+Plant/PEA configuration ,1,1,1,1,1,1,1,1,1
+Optimized process parameters,1,1,1,1,1,0,0,0,0

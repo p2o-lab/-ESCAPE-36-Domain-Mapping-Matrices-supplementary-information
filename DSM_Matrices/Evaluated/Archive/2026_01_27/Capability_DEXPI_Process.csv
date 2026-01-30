@@ -1,0 +1,6 @@
+,ProcessProcess,ProcessProcessModel,ProcessProcessModel_ListOfMaterialComponents,ProcessProcessModel_ProcessConnection,ProcessProcessModel_MaterialComponent,ProcessProcessModel_ProcessStep,ProcessProcessModel_MaterialTemplate,ProcessProcessModel_MaterialStateType,ProcessProcessModel_materialState,ProcessProcessModel_Composition,ProcessProcessModel_InstrumentationSystemActivity
+Stationary and dynamic parameters of a largely product independent process plant ,1,1,1,1,1,1,1,1,1,1,1
+Capabilities resulting from the boundary conditions of the used equipment ,1,1,1,1,1,1,1,1,1,1,1
+Material property parameters of the equipment ,1,1,1,1,1,1,1,1,1,1,1
+Operational and behavioral equipment information including automation ,1,1,1,1,1,1,1,1,1,1,1
+Technical criteria (e.g max-min Temperature/pressure/viscosity),1,1,1,1,1,1,1,1,1,1,1

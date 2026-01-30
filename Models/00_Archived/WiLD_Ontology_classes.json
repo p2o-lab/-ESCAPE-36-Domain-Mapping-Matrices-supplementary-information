@@ -1,0 +1,10 @@
+{
+    "WiLD_Ontology":
+    [
+        "Activity",
+        "ConditionalActivity",
+        "ParallelActivity",
+        "SequentialActivity",
+        "ActiveOrInitialisedInstanceState"
+    ]
+}

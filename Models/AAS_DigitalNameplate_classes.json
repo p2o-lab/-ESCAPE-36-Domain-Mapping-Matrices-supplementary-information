@@ -1,0 +1,9 @@
+{
+    "AAS_DigitalNameplate":
+    [
+        "Nameplate",
+        "AddressInformation",
+        "Markings",
+        "AssetSpecificProperties"
+    ]
+}

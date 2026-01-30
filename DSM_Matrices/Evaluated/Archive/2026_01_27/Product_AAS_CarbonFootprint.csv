@@ -1,0 +1,5 @@
+,CarbonFootprint,CF_Product,CF_Product_ProductCarbonFootprint,CF_Product_PCF_LifeCyclePhases,CF_Product_PCF_CalculationMethods,CF_SpecificCarbonFootprint,CF_SpecificCarbonFootprint_Rule,CF_SpecificCarbonFootprint_ExternalAPI,CF_SpecificCarbonFootprint_Information
+Contains component/chemical properties,1,1,1,1,1,0,0,0,0
+Contains Specification and data sheets,1,1,1,0,0,0,0,0,0
+Stores Physical properties of component mixtures and product specifications,0,0,0,0,0,0,0,0,0
+Contaions additional information about Component,1,1,1,1,1,0,0,0,0

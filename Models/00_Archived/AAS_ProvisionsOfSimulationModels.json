@@ -1,0 +1,14 @@
+{
+    "AAS_ProvisionsOfSimulationModels":
+    [
+        "SimulationModel",
+        "SimPurpose",
+        "Enviroment",
+        "SimulationTool",
+        "SolverAndTolerances",
+        "ModelFile",
+        "ModelFileVersion",
+        "SimModManufacturerinformation",
+        "Ports"
+    ]
+}

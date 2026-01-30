@@ -1,0 +1,11 @@
+{
+    "AAS_HandoverDocumentation":
+    [
+        "HandoverDocumentation",
+        "Document",
+        "DocumentID",
+        "DocumentClassification",
+        "DocumentVersion",
+        "DocumentedEntities"                
+    ]
+}

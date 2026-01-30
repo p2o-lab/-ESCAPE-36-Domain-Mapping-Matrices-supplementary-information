@@ -1,0 +1,13 @@
+{
+    "metadata4ing_classes":
+    [
+        "Organisation",
+        "Person",
+        "SoftwareAkteur",
+        "hasMeasurementUncertainty",
+        "Project",
+        "Activity",
+        "Method",
+        "Value"
+    ]
+}

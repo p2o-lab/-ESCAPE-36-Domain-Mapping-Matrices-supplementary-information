@@ -1,0 +1,6 @@
+,PlantModel,PlantDiagram,PlantEnumerations,PlantInstrumentation,PlantPiping,PlantPlantModel,PlantStructure,PlantProcessEquipment
+"Stationary and dynamic parameters of a largely product independent process plant ",1,,,,,,,
+"Capabilities resulting from the boundary conditions of the used equipment ",0,,,,,,,
+"Material property parameters of the equipment ",0,,,,,,,
+"Operational and behavioral equipment information including automation ",1,,,,,,,
+Technical criteria (e.g max-min Temperature/pressure/viscosity),1,,,,,,,

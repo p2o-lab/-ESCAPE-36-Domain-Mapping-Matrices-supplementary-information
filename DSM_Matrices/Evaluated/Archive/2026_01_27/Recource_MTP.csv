@@ -1,0 +1,5 @@
+,CommunicationSet,HMISet,InformationFlowConnector,MassFlowConnector,ServiceSet,ServiceRelation,ServiceProcedure,ServiceParameter,ConfigurationParameter
+Models Equipment related attributes ,0,0,0,0,1,1,1,1,1
+Models Characteristics of mobile equipment,0,0,0,0,1,1,1,1,1
+Models Equipment related characteristics,0,0,0,0,1,1,1,1,1
+List of equipment elements,0,0,0,0,0,0,0,0,0

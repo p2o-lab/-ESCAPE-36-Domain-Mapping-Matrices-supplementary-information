@@ -1,0 +1,4 @@
+,ProcessProcess,ProcessProcessModel,ProcessProcessModel_ListOfMaterialComponents,ProcessProcessModel_ProcessConnection,ProcessProcessModel_MaterialComponent,ProcessProcessModel_ProcessStep,ProcessProcessModel_MaterialTemplate,ProcessProcessModel_MaterialStateType,ProcessProcessModel_materialState,ProcessProcessModel_Composition,ProcessProcessModel_InstrumentationSystemActivity
+Contains information about chemical and physical engineering relationships,,1,,,,,1,1,,,
+Contains Information for process simulation environments,,1,,,,,,,,,
+Contains Equations used for process modelling,,0,,,,,,,,,

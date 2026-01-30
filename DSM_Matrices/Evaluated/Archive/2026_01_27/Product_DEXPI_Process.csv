@@ -1,0 +1,5 @@
+,ProcessProcess,ProcessProcessModel,ProcessProcessModel_ListOfMaterialComponents,ProcessProcessModel_ProcessConnection,ProcessProcessModel_MaterialComponent,ProcessProcessModel_ProcessStep,ProcessProcessModel_MaterialTemplate,ProcessProcessModel_MaterialStateType,ProcessProcessModel_materialState,ProcessProcessModel_Composition,ProcessProcessModel_InstrumentationSystemActivity
+Contains component/chemical properties,0,0,0,0,0,0,0,0,0,0,0
+Contains Specification and data sheets,0,0,0,0,0,0,0,0,0,0,0
+Stores Physical properties of component mixtures and product specifications,0,0,0,0,0,0,0,0,0,0,0
+Contaions additional information about Component,0,0,0,0,0,0,0,0,0,0,0

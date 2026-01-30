@@ -1,0 +1,42 @@
+{
+    "Product": [
+        "Contains component/chemical properties",
+        "Contains Specification and data sheets",
+        "Stores Physical properties of component mixtures and product specifications",
+        "Contaions additional information about Component"
+    ],
+    "Process": [
+        "Contains information about chemical and physical engineering relationships",
+        "Contains Information for process simulation environments",
+        "Contains Equations used for process modelling"
+    ],
+    "Recource": [
+        "Models Equipment related attributes ",
+        "Models Characteristics of mobile equipment",
+        "Models Equipment related characteristics",
+        "List of equipment elements"
+
+    ],
+    "Transformation": [
+        "Contains Laboratory measurements ",
+        "Contains Equipment independent information about the production process",
+        "Equipment independent simulation models for the production process",
+        "Contains Residence times, throughputs, or risk potentials",
+        "Conceptual design knowledge",
+        "Capability requirements to be fulfilled by the capability model"
+    ],
+    "Capability": [
+        "Stationary and dynamic parameters of a largely product independent process plant ",
+        "Capabilities resulting from the boundary conditions of the used equipment ",
+        "Material property parameters of the equipment ",
+        "Operational and behavioral equipment information including automation ",
+        "Technical criteria (e.g max-min Temperature/pressure/viscosity)"
+    ],
+    "Operation": [
+        "Modeling of recipes ",
+        "Monitoring and executing operation ",
+        "Plant/PEA configuration ",
+        "Optimized process parameters"
+    ]
+
+}

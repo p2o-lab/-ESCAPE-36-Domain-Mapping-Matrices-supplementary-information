@@ -1,0 +1,7 @@
+,Organisation,Person,SoftwareAkteur,hasMeasurementUncertainty,Project,Activity,Method,Value
+"Contains Laboratory measurements ",,,,1,,,,1
+Contains Equipment independent information about the production process,,,,0,,,,0
+Equipment independent simulation models for the production process,,,,0,,,,0
+"Contains Residence times, throughputs, or risk potentials",,,,0,,,,0
+Conceptual design knowledge,,,,0,,,,0
+Capability requirements to be fulfilled by the capability model,,,,0,,,,0

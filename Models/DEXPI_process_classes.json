@@ -1,0 +1,16 @@
+{
+    "DEXPI_Process":
+    [
+        "ProcessProcess",
+        "ProcessProcessModel",
+        "ProcessProcessModel_ListOfMaterialComponents",
+        "ProcessProcessModel_ProcessConnection",
+        "ProcessProcessModel_MaterialComponent",
+        "ProcessProcessModel_ProcessStep",
+        "ProcessProcessModel_MaterialTemplate",
+        "ProcessProcessModel_MaterialStateType",
+        "ProcessProcessModel_materialState",
+        "ProcessProcessModel_Composition",
+        "ProcessProcessModel_InstrumentationSystemActivity"
+    ]
+}

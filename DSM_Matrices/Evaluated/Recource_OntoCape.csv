@@ -1,0 +1,5 @@
+,chemical_process_system,chemical_process_system_processing_sub_system,chemical_process_system_plant,chemical_process_system_behavior,chemical_process_system_process,chemical_process_system_process_units,chemical_process_system_operating_subsystem,material,material_chemical_process_material,material_phase_system,material_substance,model,model_cost_model,model_mathematical_model,model_modeling_task_specification,model_process_model,model_process_model_property_models,model_process_model_process_unit_model,simulation_numerical_solution_strategy
+"Models Equipment related attributes ",,,,,,1,,,,,,,,,,,,,
+Models Characteristics of mobile equipment,,,,,,1,,,,,,,,,,,,,
+Models Equipment related characteristics,,,,,,1,,,,,,,,,,,,,
+List of equipment elements,,,,,,0,,,,,,,,,,,,,

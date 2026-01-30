@@ -1,0 +1,7 @@
+,PlantModel,PlantDiagram,PlantEnumerations,PlantInstrumentation,PlantPiping,PlantPlantModel,PlantStructure,PlantProcessEquipment
+"Contains Laboratory measurements ",0,,,,,,,
+Contains Equipment independent information about the production process,1,,,,,,,
+Equipment independent simulation models for the production process,0,,,,,,,
+"Contains Residence times, throughputs, or risk potentials",1,,,,,,,
+Conceptual design knowledge,1,,,,,,,
+Capability requirements to be fulfilled by the capability model,1,,,,,,,

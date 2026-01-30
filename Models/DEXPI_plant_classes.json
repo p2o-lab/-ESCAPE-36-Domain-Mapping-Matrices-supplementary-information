@@ -1,0 +1,13 @@
+{"DEXPI_Plant":
+    [
+    "PlantModel",
+    "PlantDiagram", 
+    "PlantEnumerations", 
+    "PlantInstrumentation",
+    "PlantPiping",
+    "PlantPlantModel",
+    "PlantStructure",
+    "PlantProcessEquipment"
+    ]
+
+}

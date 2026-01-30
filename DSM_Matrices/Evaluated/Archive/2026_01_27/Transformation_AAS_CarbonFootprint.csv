@@ -1,0 +1,7 @@
+,CarbonFootprint,CF_Product,CF_Product_ProductCarbonFootprint,CF_Product_PCF_LifeCyclePhases,CF_Product_PCF_CalculationMethods,CF_SpecificCarbonFootprint,CF_SpecificCarbonFootprint_Rule,CF_SpecificCarbonFootprint_ExternalAPI,CF_SpecificCarbonFootprint_Information
+Contains Laboratory measurements ,1,1,1,0,0,0,0,0,0
+Contains Equipment independent information about the production process,1,1,1,1,0,1,1,0,1
+Equipment independent simulation models for the production process,1,1,1,0,1,0,0,0,0
+"Contains Residence times, throughputs, or risk potentials",0,0,0,0,0,0,0,0,0
+Conceptual design knowledge,0,0,0,0,0,0,0,0,0
+Capability requirements to be fulfilled by the capability model,0,0,0,0,0,0,0,0,0

@@ -1,0 +1,14 @@
+{
+    "AAS_CarbonFootprint":
+    [
+        "CarbonFootprint",
+        "CF_Product",
+        "CF_Product_ProductCarbonFootprint",
+        "CF_Product_PCF_LifeCyclePhases",
+        "CF_Product_PCF_CalculationMethods",
+        "CF_SpecificCarbonFootprint",
+        "CF_SpecificCarbonFootprint_Rule",
+        "CF_SpecificCarbonFootprint_ExternalAPI",
+        "CF_SpecificCarbonFootprint_Information"
+    ]
+}

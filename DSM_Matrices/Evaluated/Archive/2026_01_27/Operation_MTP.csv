@@ -1,0 +1,5 @@
+,CommunicationSet,HMISet,InformationFlowConnector,MassFlowConnector,ServiceSet,ServiceRelation,ServiceProcedure,ServiceParameter,ConfigurationParameter
+Modeling of recipes ,0,0,0,0,1,0,1,1,1
+Monitoring and executing operation ,0,0,0,0,1,0,1,1,1
+Plant/PEA configuration ,0,0,0,0,1,0,0,0,0
+Optimized process parameters,0,0,0,0,1,0,0,1,1
